@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My 5th page</title>
+</head>
+<body> <h1>Ragistration</h1>
+    <form action="/action.php">
+        <input type="text"placeholder="Username">
+        <br><br>
+        <input type="password"placeholder="Password">
+        <br><br>
+        <h4>Select your class</h4>
+        <label for="101">
+            <input type="radio"value="Class XI" name="Class" id="101">Class XI 
+        </label>
+        <br>
+        <label for="102"> <!--this tag is used for tap to text-->
+            <input type="radio" value="Class X" name="Class" id="102">Class X
+        </label>
+        <br>
+        <h4>Choose your fav subject</h4>
+        <label for="math">
+        <input type="checkbox" value="math" name="subject" id="101"> Math
+        </label> 
+        <br>
+        <label for="phy">
+            <input type="checkbox" value="phy" name="subject" id="102"> Phy
+        </label>
+        <br>
+        <label for="che">
+            <input type="checkbox" value="phy" name="subject" id="103"> Che
+        </label>
+        <br>
+        <label for="hin">
+            <input type="checkbox" value="hin" name="subject" id="104"> Hin
+        </label>
+        <br><br>
+        <h4>Select your city</h4>
+        <select name="City" >
+            <option value="Delhi">Delhi</option>
+            <option value="Banglore">Banglore</option>
+            <option value="Pune">Pune</option>
+            <option value="Ranchi">Ranchi</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Patna">Patna</option>
+        </select>
+        <br><br>
+        <textarea name="Feedback" placeholder="Feedback" id="101" rows="5"></textarea>
+        <input type="submit">
+    </form>
+    
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+body{
+    border : 2px solid black ;
+   text-align: center;
+   font-family: Times New Roman, Georgia;
+   padding:100px ;
+}
+table {
+  width: 80%;
+ margin-left: auto;
+ margin-right: auto;
+ 
+}
+td,th {
+    padding: 8px;
+    border: 1px solid black;
+}
+
+h1 {
+    background-color: #FFDCDC;
+    color: #030303;
+    text-align: center;
+    text-decoration: underline;
+}
+
+HEADER {
+    background-color: #FFF2EB;
+    text-align: right;
+}
+main {
+    background-color: #FFE8CD;
+}
+#One,#Two,#Three {
+    padding: 25px;
+    text-align: left;
+    margin-left: 50px;
+}
+footer {
+    background-color: #FFD6BA;
+}
+
+#aafrin {
+    text-align: left;
+}
+.img_deg {
+    float:right;
+    margin-right: 50px;
+    margin-top: 10px;
+}
+h2,h3 {
+    text-align: left;
+    background-color: rgb(241, 126, 145);
+     margin-left: 50px;
+     margin-right: 50px;
+}
+article {
+    text-align: start;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+p {
+    text-align: start;
+     margin-left: 50px;
+     margin-right: 50px;
+}
+#ek,#do,#tin,#char,#panch,#six,#saat {
+    text-align: start;
+     margin-left: 50px;
+     margin-right: 50px;
+     font-family: Times New Roman, Georgia;
+}
+#ten {
+    text-align: right;
+     margin-right: 50px;
+     margin-left: 50px;
+     margin-top: 50px;
+}
+
